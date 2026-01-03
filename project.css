@@ -1,0 +1,40 @@
+body {
+    margin: 0;
+    font-family: Arial;
+    background: #f4f4f4;
+}
+
+.header {
+    background: #333;
+    color: white;
+    padding: 15px;
+    position: fixed;
+    width: 100%;
+    top: 0;
+}
+
+.nav a {
+    color: white;
+    margin: 10px;
+    text-decoration: none ;
+}
+.section {
+    padding: 100px 20px;
+    text-align: center;
+}
+.home {
+    background: #0ef;
+    background: url("blue.avif") no-repeat center/cover;
+    color: black;
+    animation: fade 2s;
+}
+button {
+    padding: 10px 20px;
+    border: none;
+    background: black;
+    color: white;
+}
+@keyframes fade {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
